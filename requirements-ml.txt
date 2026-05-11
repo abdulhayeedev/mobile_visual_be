@@ -1,0 +1,9 @@
+# Optional heavier stack (may require compilation or large downloads).
+# Install on top of requirements.txt only if you need MediaPipe / ResNet / Wav2Vec2 again.
+-r requirements.txt
+mediapipe>=0.10.14,<0.11
+librosa==0.10.2.post1
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+transformers>=4.38.0,<5

@@ -1,0 +1,68 @@
+### Secrets / env
+.env
+.env.*
+!.env.example
+
+### Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+### Packaging / builds
+build/
+dist/
+*.egg-info/
+.eggs/
+
+### Test / coverage / typecheck / lint
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+### Logs
+*.log
+storage/logs/
+
+### Databases / local state
+*.sqlite
+*.sqlite3
+*.db
+alembic/versions/*.pyc
+
+### Storage / generated media outputs (keep code, ignore data)
+storage/temp_uploads/
+storage/extracted_frames/
+storage/extracted_audio/
+storage/feature_outputs/
+storage/db/
+!storage/db/.gitkeep
+
+### ML artifacts (often large/generated)
+app/ml/artifacts/
+!app/ml/artifacts/pretrained/
+!app/ml/artifacts/labels/
+
+### OS files
+.DS_Store
+._*
+Thumbs.db
+
+### Editors / IDEs
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo

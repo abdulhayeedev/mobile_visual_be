@@ -1,0 +1,10 @@
+01_metadata.png
+02_faces_per_frame.png
+03_head_pose_series.png
+04_expression_geometry.png
+05_landmark_trajectory_nose.png
+06_face_embedding_heatmap.png
+07_mfcc_mean_std.png
+08_spectral_means.png
+09_pitch_summary.png
+10_aggregated_face_and_pose.png
